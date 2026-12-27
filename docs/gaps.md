@@ -6,7 +6,7 @@ Every known shortfall, one entry each, ranked by user impact (how many Lightroom
 how hard it blocks them), then by effort. **Agents pick work from the top** (the first entry nobody is
 working on). When you close a gap, delete or shrink its entry, update its rows in
 [parity-checklist.md](parity-checklist.md), and the numbers in [target-app-parity.md](target-app-parity.md)
-and [ROADMAP.md](../ROADMAP.md) if they move.
+and [ROADMAP.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md) if they move.
 
 Hours are Opus 5.5 agent wall-clock hours (see [target-app-parity.md](target-app-parity.md#how-hours-are-calibrated)).
 `B` marks a gap that blocks **beta**.
@@ -73,7 +73,7 @@ Beta-blocking gaps (B) total **~230–430 h**; with the stability and platform w
 - 2026-10-08: CR3 CRX lossless and C-RAW (#279), Fujifilm compressed RAF (#282), AI RAW denoise (#384),
   Lightroom catalog import (#218), German, Spanish, Russian UI.
 - 2026-10-07: RW2 every format (#215), faces recognition in pure Rust (#174).
-- 2026-10-05: compressed NEF (#86). The older history is in [ROADMAP.md](../ROADMAP.md#progress-log).
+- 2026-10-05: compressed NEF (#86). The older history is in [ROADMAP.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md#progress-log).
 
 ## Revision history
 

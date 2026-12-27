@@ -32,7 +32,7 @@
   <img alt="macOS, Windows, Linux and Web" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20Web-8a5800?style=flat-square">
   <img alt="MCP server included" src="https://img.shields.io/badge/MCP-ready-8a5800?style=flat-square">
   <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-8a5800?style=flat-square">
-  <a href="ROADMAP.md"><img alt="Status: young and moving fast" src="https://img.shields.io/badge/status-young%20%26%20moving%20fast-f2a516?style=flat-square"></a>
+  <a href="[ROADMAP.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md)"><img alt="Status: young and moving fast" src="https://img.shields.io/badge/status-young%20%26%20moving%20fast-f2a516?style=flat-square"></a>
   <br>
   <a href="https://sonarcloud.io/project/overview?id=storytold_lightcraft"><img alt="Scanned by SonarCloud" src="https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&logo=sonarqubecloud&logoColor=white"></a>
   <a href="https://coderabbit.ai"><img alt="Reviewed by CodeRabbit" src="https://img.shields.io/coderabbit/prs/github/storytold/lightcraft?style=flat-square&label=Reviewed%20by%20CodeRabbit&logo=coderabbit"></a>
@@ -71,7 +71,7 @@
   <a href="#fast-native-private">Performance</a> ·
   <a href="#feature-status">Status</a> ·
   <a href="#quick-start">Quick start</a> ·
-  <a href="ROADMAP.md">Roadmap</a> ·
+  <a href="[ROADMAP.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md)">Roadmap</a> ·
   <a href="#downloads">Downloads</a> ·
   <a href="#the-crafting-apps">Crafting Apps</a>
 </p>
@@ -339,7 +339,7 @@ lightcraft --control 7980 ~/Pictures/trip
 
 ## Feature status
 
-LightCraft is young and moving fast: **alpha**. **Where we honestly stand** (details in the [roadmap](ROADMAP.md) and
+LightCraft is young and moving fast: **alpha**. **Where we honestly stand** (details in the [roadmap](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md) and
 [docs/target-app-parity.md](docs/target-app-parity.md)):
 
 - **By feature count we're at ~82%** (core features 98%), tracked row by row in
@@ -357,7 +357,7 @@ LightCraft is young and moving fast: **alpha**. **Where we honestly stand** (det
   - **on-screen HDR display, video import/editing, and the Book / Map module views.** Print layouts and
     colour-managed PDF output work; direct printer output and page overlays remain missing. Slideshow playback
     and export work, with a dedicated module editor and music still missing.
-- **What's next:** see [the ranked gaps](docs/gaps.md) and [the roadmap](docs/roadmap.md).
+- **What's next:** see [the ranked gaps](docs/gaps.md) and [the roadmap](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/docs/roadmap.md).
 
 | Area | Status |
 |---|---|

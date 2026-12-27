@@ -234,7 +234,7 @@ gaps: Canon CR3 decodes from sensor data on three verified bodies only, compress
 open as previews, and colour on every non-DNG raw is estimated rather than measured.
 
 **Alpha gate:** all six core workflows (import, cull, develop, save and reopen, batch looks, export)
-work end to end on macOS; see the table in [roadmap.md](roadmap.md#alpha-gate). The partial rows (CR3
+work end to end on macOS; see the table in [roadmap.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/docs/roadmap.md#alpha-gate). The partial rows (CR3
 variants, compressed ORF, HE NEF as previews) degrade but don't block a workflow.
 
 **To beta:** ~14 points of readiness, **~340–600 h**: the `B` gaps in [gaps.md](gaps.md)

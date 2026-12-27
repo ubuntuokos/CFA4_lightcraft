@@ -28,7 +28,7 @@
   <img alt="macOS, Windows, Linux and Web" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20Web-8a5800?style=flat-square">
   <img alt="MCP server included" src="https://img.shields.io/badge/MCP-ready-8a5800?style=flat-square">
   <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-8a5800?style=flat-square">
-  <a href="ROADMAP.md"><img alt="Status: young and moving fast" src="https://img.shields.io/badge/status-young%20%26%20moving%20fast-f2a516?style=flat-square"></a>
+  <a href="[ROADMAP.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md)"><img alt="Status: young and moving fast" src="https://img.shields.io/badge/status-young%20%26%20moving%20fast-f2a516?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@
   <a href="#fast-native-private">效能</a> ·
   <a href="#feature-status">功能狀態</a> ·
   <a href="#quick-start">快速開始</a> ·
-  <a href="ROADMAP.md">路線圖</a> ·
+  <a href="[ROADMAP.md](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md)">路線圖</a> ·
   <a href="#downloads">下載</a> ·
   <a href="#the-crafting-apps">Crafting Apps</a>
 </p>
@@ -311,7 +311,7 @@ lightcraft --control 7980 ~/Pictures/trip
 
 ## Feature status
 
-LightCraft 還很年輕，而且進展飛快：**Alpha 階段**。**老實說，我們目前的進度是**（細節見[路線圖](ROADMAP.md)和
+LightCraft 還很年輕，而且進展飛快：**Alpha 階段**。**老實說，我們目前的進度是**（細節見[路線圖](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/ROADMAP.md)和
 [docs/target-app-parity.md](docs/target-app-parity.md)）：
 
 - **依功能數量計算，約達 Lightroom 的 81%**（核心功能 98%），逐行記錄在
@@ -325,7 +325,7 @@ LightCraft 還很年輕，而且進展飛快：**Alpha 階段**。**老實說，
   - **AI 遮色片與降噪：** 主體與天空選取目前是傳統啟發式演算法；
   - **網路照片庫：** 預覽只讀取 raw 的標頭 — 或者，對於 CR3 或預覽標籤位於其後的 TIFF raw，只讀取稀疏規劃器指定的範圍 — 以及其內嵌的 JPEG（56.5 MB → 5.9 MB，10 秒 → 1 秒，測得於測試用的網路共用資料夾），但*顯影後*的畫面仍需要透過網路傳輸感光元件資料；詳見 [docs/raw-preview-reads.md](docs/raw-preview-reads.md)；
   - **螢幕上的 HDR 顯示、影片，以及 Lightroom Classic 的列印、書冊與地圖模組。**
-- **接下來做什麼：** 見[依影響力排序的缺口](docs/gaps.md)和[路線圖](docs/roadmap.md)。
+- **接下來做什麼：** 見[依影響力排序的缺口](docs/gaps.md)和[路線圖](https://github.com/ubuntuokos/CFA4-Plans/blob/main/archive/source-documents/CFA4_lightcraft/docs/roadmap.md)。
 
 | 領域 | 狀態 |
 |---|---|
